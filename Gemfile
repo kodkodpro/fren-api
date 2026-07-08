@@ -32,7 +32,7 @@ group :development do
   gem "brakeman", "8.0.5", require: false
   gem "bundler-audit", "0.9.3"
   gem "bundle_update_interactive", "0.13.2"
-  gem "rubocop", "1.88.0", require: false
+  gem "rubocop", "1.88.2", require: false
   gem "rubocop-factory_bot", "2.28.0", require: false
   gem "rubocop-minitest", "0.39.1", require: false
   gem "rubocop-performance", "1.26.1", require: false
